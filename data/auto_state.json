@@ -325,6 +325,11 @@
   "https://www.wskarting.it/results/FC/2026/Round1/miniu10_participants_1.pdf": "wsk participants",
   "https://www.wskarting.it/results/FC/2026/Round1/ok-njunior_participants_6.pdf": "wsk participants",
   "https://www.wskarting.it/results/FC/2026/Round1/okjunior_participants_3.pdf": "wsk participants",
+  "https://www.wskarting.it/results/FC/2026/Round2/minigr3_243.pdf": "wsk final",
+  "https://www.wskarting.it/results/FC/2026/Round2/minigr3_participants_2.pdf": "wsk participants",
+  "https://www.wskarting.it/results/FC/2026/Round2/miniu10_participants_1.pdf": "wsk participants",
+  "https://www.wskarting.it/results/FC/2026/Round2/ok-njunior_participants_6.pdf": "wsk participants",
+  "https://www.wskarting.it/results/FC/2026/Round2/okjunior_participants_3.pdf": "wsk participants",
   "https://www.wskarting.it/results/MS/2022/Round1/mini_participants_1.pdf": "wsk participants",
   "https://www.wskarting.it/results/MS/2022/Round1/okjunior_participants_3.pdf": "wsk participants",
   "https://www.wskarting.it/results/MS/2022/Round2/mini_participants_1.pdf": "wsk participants",
@@ -1376,6 +1381,21 @@
    },
    "2026:wsk_finalcup:2": {
     "checked": "2026-09-24",
+    "classes": {
+     "Mini Gr.3": {
+      "final_seen": "https://www.wskarting.it/results/FC/2026/Round2/minigr3_243.pdf?update=30",
+      "status": "entered"
+     },
+     "Mini U10": {
+      "status": "absent"
+     },
+     "OK Junior": {
+      "status": "absent"
+     },
+     "OK-N Junior": {
+      "status": "absent"
+     }
+    },
     "end": "2026-11-22",
     "url": "https://www.wskarting.it/results.asp?yy=2026&r=2&c=12&s=WSK_Finalcup"
    },
