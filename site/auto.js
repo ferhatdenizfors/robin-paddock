@@ -1,6 +1,6 @@
 window.RR_AUTO = {
- "updated": "2026-11-15",
- "checked": "2026-11-21T12:43:50Z",
+ "updated": "2026-11-23",
+ "checked": "2026-11-23T14:45:31Z",
  "news": [
   {
    "date": "2026-11-14",
@@ -275,6 +275,30 @@ window.RR_AUTO = {
  ],
  "results": [
   {
+   "id": "auto-wsk-final-cup-2026-11-22-mini-gr-3",
+   "date": "2026-11-22",
+   "year": 2026,
+   "series": "WSK Final Cup",
+   "round": "R2",
+   "track": "South Garda Karting, Lonato",
+   "trackId": "lonato",
+   "country": "ITA",
+   "class": "Mini Gr.3",
+   "quali": "12",
+   "heats": "11-25-DNS",
+   "prefinal": "DNS (B)",
+   "final": "DNS",
+   "finalPos": null,
+   "fieldSize": 35,
+   "entries": 56,
+   "sources": [
+    "https://www.wskarting.it/results/FC/2026/Round2/GR3.pdf",
+    "https://www.wskarting.it/results.asp?yy=2026&r=2&c=12&s=WSK_Finalcup"
+   ],
+   "confidence": "high",
+   "auto": true
+  },
+  {
    "id": "auto-rotax-grand-finals-2026-11-14-rotax-mini-max",
    "date": "2026-11-14",
    "year": 2026,
@@ -336,76 +360,6 @@ window.RR_AUTO = {
   ]
  },
  "log": [
-  {
-   "date": "2026-11-14",
-   "source": "rotax_italia",
-   "msg": "ok: 2 requests, 4 s, 0 news, 0 result rows"
-  },
-  {
-   "date": "2026-11-14",
-   "source": "wsk",
-   "msg": "wsk: 4 HTTP requests"
-  },
-  {
-   "date": "2026-11-14",
-   "source": "wsk",
-   "msg": "ok: 4 requests, 9 s, 0 news, 7 result rows"
-  },
-  {
-   "date": "2026-11-15",
-   "source": "international",
-   "msg": "international: Rotax Grand Finals Mini 2026-11-14: final 28"
-  },
-  {
-   "date": "2026-11-15",
-   "source": "international",
-   "msg": "international: 16 HTTP requests {'rmcit.3mkevents.com': 2, 'grandfinals.rotax-racing.com': 1, 'www.apex-timing.com': 11, 'backend.fiakarting.com': 2}, 1 result rows"
-  },
-  {
-   "date": "2026-11-15",
-   "source": "international",
-   "msg": "ok: 16 requests, 26 s, 0 news, 1 result rows"
-  },
-  {
-   "date": "2026-11-15",
-   "source": "news_rss",
-   "msg": "news_rss: 0 items in https://www.vroomkart.com/rss.xml"
-  },
-  {
-   "date": "2026-11-15",
-   "source": "news_rss",
-   "msg": "news_rss: 0 items in https://www.vroomkart.it/rss.xml"
-  },
-  {
-   "date": "2026-11-15",
-   "source": "news_rss",
-   "msg": "news_rss: 22 feeds requested, 15 Robin items in feeds, 3 new"
-  },
-  {
-   "date": "2026-11-15",
-   "source": "news_rss",
-   "msg": "ok: 22 requests, 23 s, 3 news, 0 result rows"
-  },
-  {
-   "date": "2026-11-15",
-   "source": "rotax_ch",
-   "msg": "rotax_ch: 3 HTTP requests, 0 result rows"
-  },
-  {
-   "date": "2026-11-15",
-   "source": "rotax_ch",
-   "msg": "ok: 3 requests, 7 s, 0 news, 0 result rows"
-  },
-  {
-   "date": "2026-11-15",
-   "source": "rotax_italia",
-   "msg": "rotax_italia: no \"Risultati 2025\" page on rotaxmaxkart.it (nothing published for 2025)"
-  },
-  {
-   "date": "2026-11-15",
-   "source": "rotax_italia",
-   "msg": "rotax_italia: 2 HTTP requests, 0 new result rows"
-  },
   {
    "date": "2026-11-15",
    "source": "rotax_italia",
@@ -485,6 +439,76 @@ window.RR_AUTO = {
    "date": "2026-11-21",
    "source": "wsk",
    "msg": "ok: 4 requests, 10 s, 0 news, 7 result rows"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "international",
+   "msg": "international: 5 HTTP requests {'rmcit.3mkevents.com': 2, 'grandfinals.rotax-racing.com': 1, 'backend.fiakarting.com': 2}, 0 result rows"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "international",
+   "msg": "ok: 5 requests, 7 s, 0 news, 0 result rows"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "news_rss",
+   "msg": "news_rss: 0 items in https://www.vroomkart.com/rss.xml"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "news_rss",
+   "msg": "news_rss: 0 items in https://www.vroomkart.it/rss.xml"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "news_rss",
+   "msg": "news_rss: 22 feeds requested, 12 Robin items in feeds, 0 new"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "news_rss",
+   "msg": "ok: 22 requests, 21 s, 0 news, 0 result rows"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "rotax_ch",
+   "msg": "rotax_ch: 3 HTTP requests, 0 result rows"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "rotax_ch",
+   "msg": "ok: 3 requests, 7 s, 0 news, 0 result rows"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "rotax_italia",
+   "msg": "rotax_italia: no \"Risultati 2025\" page on rotaxmaxkart.it (nothing published for 2025)"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "rotax_italia",
+   "msg": "rotax_italia: 2 HTTP requests, 0 new result rows"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "rotax_italia",
+   "msg": "ok: 2 requests, 6 s, 0 news, 0 result rows"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "wsk",
+   "msg": "wsk: 2026-11-22 WSK Final Cup R2 Mini Gr.3: final DNS"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "wsk",
+   "msg": "wsk: 6 HTTP requests"
+  },
+  {
+   "date": "2026-11-23",
+   "source": "wsk",
+   "msg": "ok: 6 requests, 18 s, 0 news, 8 result rows"
   }
  ]
 };

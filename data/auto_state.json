@@ -325,6 +325,7 @@
   "https://www.wskarting.it/results/FC/2026/Round1/miniu10_participants_1.pdf": "wsk participants",
   "https://www.wskarting.it/results/FC/2026/Round1/ok-njunior_participants_6.pdf": "wsk participants",
   "https://www.wskarting.it/results/FC/2026/Round1/okjunior_participants_3.pdf": "wsk participants",
+  "https://www.wskarting.it/results/FC/2026/Round2/GR3.pdf": "wsk booklet",
   "https://www.wskarting.it/results/FC/2026/Round2/minigr3_243.pdf": "wsk final",
   "https://www.wskarting.it/results/FC/2026/Round2/minigr3_participants_2.pdf": "wsk participants",
   "https://www.wskarting.it/results/FC/2026/Round2/miniu10_participants_1.pdf": "wsk participants",
@@ -1384,7 +1385,7 @@
     "classes": {
      "Mini Gr.3": {
       "final_seen": "https://www.wskarting.it/results/FC/2026/Round2/minigr3_243.pdf?update=30",
-      "status": "entered"
+      "status": "done"
      },
      "Mini U10": {
       "status": "absent"
@@ -1396,6 +1397,7 @@
       "status": "absent"
      }
     },
+    "complete": true,
     "end": "2026-11-22",
     "url": "https://www.wskarting.it/results.asp?yy=2026&r=2&c=12&s=WSK_Finalcup"
    },
@@ -1710,6 +1712,30 @@
     ],
     "track": "Prokart Raceland Wackersdorf",
     "trackId": "wackersdorf",
+    "year": 2026
+   },
+   "auto-wsk-final-cup-2026-11-22-mini-gr-3": {
+    "auto": true,
+    "class": "Mini Gr.3",
+    "confidence": "high",
+    "country": "ITA",
+    "date": "2026-11-22",
+    "entries": 56,
+    "fieldSize": 35,
+    "final": "DNS",
+    "finalPos": null,
+    "heats": "11-25-DNS",
+    "id": "auto-wsk-final-cup-2026-11-22-mini-gr-3",
+    "prefinal": "DNS (B)",
+    "quali": "12",
+    "round": "R2",
+    "series": "WSK Final Cup",
+    "sources": [
+     "https://www.wskarting.it/results/FC/2026/Round2/GR3.pdf",
+     "https://www.wskarting.it/results.asp?yy=2026&r=2&c=12&s=WSK_Finalcup"
+    ],
+    "track": "South Garda Karting, Lonato",
+    "trackId": "lonato",
     "year": 2026
    },
    "auto-wsk-super-cup-2024-09-08-mini-u10": {
