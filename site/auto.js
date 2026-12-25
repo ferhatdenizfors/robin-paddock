@@ -1,7 +1,17 @@
 window.RR_AUTO = {
- "updated": "2026-12-11",
- "checked": "2026-12-23T11:33:19Z",
+ "updated": "2026-12-25",
+ "checked": "2026-12-25T11:42:56Z",
  "news": [
+  {
+   "date": "2026-12-25",
+   "headline": "Minttu Räikkönen kuvasi perheen joulua – Robin-pojan reaktio joulumuoriin huvittaa",
+   "source": "Iltalehti",
+   "url": "https://www.iltalehti.fi/muutlajit/a/e733be11-6aad-4ce0-b35f-4177d0ac820f",
+   "lang": "fi",
+   "category": "other",
+   "importance": 3,
+   "auto": true
+  },
   {
    "date": "2026-12-11",
    "headline": "Miksi Robin Räikkönen kilpaili Italian lipun alla? IL: Nyt tuli selitys",
@@ -381,81 +391,6 @@ window.RR_AUTO = {
  },
  "log": [
   {
-   "date": "2026-12-11",
-   "source": "wsk",
-   "msg": "wsk: 4 HTTP requests"
-  },
-  {
-   "date": "2026-12-11",
-   "source": "wsk",
-   "msg": "ok: 4 requests, 8 s, 0 news, 8 result rows"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "international",
-   "msg": "international: 5 HTTP requests {'rmcit.3mkevents.com': 2, 'grandfinals.rotax-racing.com': 1, 'backend.fiakarting.com': 2}, 0 result rows"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "international",
-   "msg": "ok: 5 requests, 8 s, 0 news, 0 result rows"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "news_rss",
-   "msg": "news_rss: feed unavailable: https://www.grandprix.com/rss.xml"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "news_rss",
-   "msg": "news_rss: 0 items in https://www.vroomkart.com/rss.xml"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "news_rss",
-   "msg": "news_rss: 0 items in https://www.vroomkart.it/rss.xml"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "news_rss",
-   "msg": "news_rss: 22 feeds requested, 9 Robin items in feeds, 0 new"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "news_rss",
-   "msg": "ok: 23 requests, 27 s, 0 news, 0 result rows"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "rotax_ch",
-   "msg": "rotax_ch: 3 HTTP requests, 0 result rows"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "rotax_ch",
-   "msg": "ok: 3 requests, 7 s, 0 news, 0 result rows"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "rotax_italia",
-   "msg": "rotax_italia: no \"Risultati 2025\" page on rotaxmaxkart.it (nothing published for 2025)"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "rotax_italia",
-   "msg": "rotax_italia: 2 HTTP requests, 0 new result rows"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "rotax_italia",
-   "msg": "ok: 2 requests, 5 s, 0 news, 0 result rows"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "wsk",
-   "msg": "wsk: 4 HTTP requests"
-  },
-  {
    "date": "2026-12-17",
    "source": "wsk",
    "msg": "ok: 4 requests, 9 s, 0 news, 8 result rows"
@@ -529,6 +464,81 @@ window.RR_AUTO = {
    "date": "2026-12-23",
    "source": "wsk",
    "msg": "ok: 4 requests, 9 s, 0 news, 8 result rows"
+  },
+  {
+   "date": "2026-12-25",
+   "source": "international",
+   "msg": "international: 5 HTTP requests {'rmcit.3mkevents.com': 2, 'grandfinals.rotax-racing.com': 1, 'backend.fiakarting.com': 2}, 0 result rows"
+  },
+  {
+   "date": "2026-12-25",
+   "source": "international",
+   "msg": "ok: 5 requests, 6 s, 0 news, 0 result rows"
+  },
+  {
+   "date": "2026-12-25",
+   "source": "news_rss",
+   "msg": "news_rss: 0 items in https://www.racefans.net/feed/"
+  },
+  {
+   "date": "2026-12-25",
+   "source": "news_rss",
+   "msg": "news_rss: 0 items in https://www.vroomkart.com/rss.xml"
+  },
+  {
+   "date": "2026-12-25",
+   "source": "news_rss",
+   "msg": "news_rss: 0 items in https://www.vroomkart.it/rss.xml"
+  },
+  {
+   "date": "2026-12-25",
+   "source": "news_rss",
+   "msg": "news_rss: 22 feeds requested, 10 Robin items in feeds, 1 new"
+  },
+  {
+   "date": "2026-12-25",
+   "source": "news_rss",
+   "msg": "ok: 22 requests, 16 s, 1 news, 0 result rows"
+  },
+  {
+   "date": "2026-12-25",
+   "source": "rotax_ch",
+   "msg": "rotax_ch: 3 HTTP requests, 0 result rows"
+  },
+  {
+   "date": "2026-12-25",
+   "source": "rotax_ch",
+   "msg": "ok: 3 requests, 6 s, 0 news, 0 result rows"
+  },
+  {
+   "date": "2026-12-25",
+   "source": "rotax_italia",
+   "msg": "rotax_italia: no \"Risultati 2025\" page on rotaxmaxkart.it (nothing published for 2025)"
+  },
+  {
+   "date": "2026-12-25",
+   "source": "rotax_italia",
+   "msg": "rotax_italia: 2 HTTP requests, 0 new result rows"
+  },
+  {
+   "date": "2026-12-25",
+   "source": "rotax_italia",
+   "msg": "ok: 2 requests, 4 s, 0 news, 0 result rows"
+  },
+  {
+   "date": "2026-12-25",
+   "source": "wsk",
+   "msg": "wsk: homepage unavailable - WSK series not checked"
+  },
+  {
+   "date": "2026-12-25",
+   "source": "wsk",
+   "msg": "wsk: 4 HTTP requests"
+  },
+  {
+   "date": "2026-12-25",
+   "source": "wsk",
+   "msg": "ok: 12 requests, 409 s, 0 news, 8 result rows"
   }
  ]
 };
