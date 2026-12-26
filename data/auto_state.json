@@ -1526,6 +1526,66 @@
     "end": "2026-03-22",
     "url": "https://www.wskarting.it/results.asp?yy=2026&r=5&c=16&s=wsk_supermasterseries"
    },
+   "2027:wsk_finalcup:1": {
+    "checked": "2026-12-26",
+    "end": "2027-10-17",
+    "url": "https://www.wskarting.it/results.asp?yy=2027&r=1&c=18&s=WSK_Finalcup"
+   },
+   "2027:wsk_finalcup:2": {
+    "checked": "2026-12-26",
+    "end": "2027-11-28",
+    "url": "https://www.wskarting.it/results.asp?yy=2027&r=2&c=17&s=WSK_Finalcup"
+   },
+   "2027:wsk_finalcup:3": {
+    "checked": "2026-12-26",
+    "end": "2027-12-05",
+    "url": "https://www.wskarting.it/results.asp?yy=2027&r=3&c=128&s=WSK_Finalcup"
+   },
+   "2027:wsk_openseries:1": {
+    "checked": "2026-12-26",
+    "end": "2027-04-04",
+    "url": "https://www.wskarting.it/results.asp?yy=2027&r=1&c=12&s=WSK_Openseries"
+   },
+   "2027:wsk_openseries:2": {
+    "checked": "2026-12-26",
+    "end": "2027-05-02",
+    "url": "https://www.wskarting.it/results.asp?yy=2027&r=2&c=16&s=WSK_Openseries"
+   },
+   "2027:wsk_openseries:3": {
+    "checked": "2026-12-26",
+    "end": "2027-06-06",
+    "url": "https://www.wskarting.it/results.asp?yy=2027&r=3&c=18&s=WSK_Openseries"
+   },
+   "2027:wsk_supercup:1": {
+    "checked": "2026-12-26",
+    "end": "2027-09-26",
+    "url": "https://www.wskarting.it/results.asp?yy=2027&r=1&c=19&s=WSK_supercup"
+   },
+   "2027:wsk_supermasterseries:1": {
+    "checked": "2026-12-26",
+    "end": "2027-01-24",
+    "url": "https://www.wskarting.it/results.asp?yy=2027&r=1&c=2&s=wsk_supermasterseries"
+   },
+   "2027:wsk_supermasterseries:2": {
+    "checked": "2026-12-26",
+    "end": "2027-01-31",
+    "url": "https://www.wskarting.it/results.asp?yy=2027&r=2&c=1&s=wsk_supermasterseries"
+   },
+   "2027:wsk_supermasterseries:3": {
+    "checked": "2026-12-26",
+    "end": "2027-02-14",
+    "url": "https://www.wskarting.it/results.asp?yy=2027&r=3&c=18&s=wsk_supermasterseries"
+   },
+   "2027:wsk_supermasterseries:4": {
+    "checked": "2026-12-26",
+    "end": "2027-02-28",
+    "url": "https://www.wskarting.it/results.asp?yy=2027&r=4&c=16&s=wsk_supermasterseries"
+   },
+   "2027:wsk_supermasterseries:5": {
+    "checked": "2026-12-26",
+    "end": "2027-03-14",
+    "url": "https://www.wskarting.it/results.asp?yy=2027&r=5&c=12&s=wsk_supermasterseries"
+   },
    "rotax_euro:2025:1": {
     "classes": {
      "Rotax Junior": {
